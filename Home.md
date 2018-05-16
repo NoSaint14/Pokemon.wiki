@@ -5,15 +5,18 @@ Monster List :
 - Moltres  HP : 400 Atk : 100 Def : 50
 - Zapdos   HP : 400 Atk : 50  Def : 100
 
-Critical Attack : Player Attack * 2
-Rate Critical Attack 25%
+Critical Attack : 
+- Player Attack * 2
+- Rate Critical Attack 25%
 
-Defense : - Player Attack - random(25)
-	  - Player Defense + random(25)
+Defense : 
+- Player Attack - random(25)   
+- Player Defense + random(25)
 
-Drop Rate : 40%
-Drop Weapon : 50%
-Drop Armor : 50%
+Drop :
+- Drop Rate : 40%
+- Drop Weapon : 50%
+- Drop Armor : 50%
 
 Weapon List :
 - Grade Legendary (Attack + random(75-100)) :
