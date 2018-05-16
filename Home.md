@@ -8,31 +8,31 @@ Monster List :
 Critical Attack : Player Attack * 2
 Rate Critical Attack 25%
 
-Defense : Player Attack - random(25)
-	  Player Defense + random(25)
+Defense : - Player Attack - random(25)
+	  - Player Defense + random(25)
 
 Drop Rate : 40%
 Drop Weapon : 50%
 Drop Armor : 50%
 
 Weapon List :
-Grade Legendary (Attack + random(75-100)) :
-- Mjolnir
-Grade Rare (Attack + random(50-75)) :
-- Gungnir
-- Excalibur
-Grade Common (Attack + random(25-50)) :
-- Trident
-- Jingu Bang
-- Crescent Blade
+- Grade Legendary (Attack + random(75-100)) :
+ 1. Mjolnir
+- Grade Rare (Attack + random(50-75)) :
+ 1. Gungnir
+ 2. Excalibur
+- Grade Common (Attack + random(25-50)) :
+ 1. Trident
+ 2. Jingu Bang
+ 3. Crescent Blade
 
 Armor List :
-Grade Legendary (Defense + random(75-100)) :
-- Kamui
-Grade Rare (Defense + random(50-75)) :
-= Assault Cuirass
-- Shiva's Guard
-Grade Common (Defense + random(25-50)) :
-- Blade Mail
-- Vanguard
-- Crimson Guard
+- Grade Legendary (Defense + random(75-100)) :
+ 1. Kamui
+- Grade Rare (Defense + random(50-75)) :
+ 1. Assault Cuirass
+ 2. Shiva's Guard
+- Grade Common (Defense + random(25-50)) : 
+ 1. Blade Mail
+ 2. Vanguard
+ 3. Crimson Guard
