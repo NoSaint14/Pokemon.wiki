@@ -31,9 +31,9 @@ Weapon List :
 
 Armor List :
 - Grade Legendary (Defense + random(75-100)) :
- 1. Kamui
+ 1. Kamui Guard
 - Grade Rare (Defense + random(50-75)) :
- 1. Assault Cuirass
+ 1. Assault Guard
  2. Shiva's Guard
 - Grade Common (Defense + random(25-50)) : 
  1. Blade Mail
